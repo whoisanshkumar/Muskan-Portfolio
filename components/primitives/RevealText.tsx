@@ -1,13 +1,12 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { cn } from "@/lib/utils";
+import { clsx } from "clsx";
 
 /**
- * Line-by-line clip reveal. Splits text into lines (by \n or by words wrapped)
- * and reveals each with a clip-path + translate. Falls back to plain text when
- * the user prefers reduced motion, and content is always present in the DOM
- * (no-JS / animations-off still shows the text).
+ * Line-by-line reveal that treats animation as progressive enhancement.
+ * Content is visible in the server-rendered HTML and remains visible if JS or
+ * IntersectionObserver fails. Reduced-motion users always get static text.
  */
 export function RevealText({
   text,
@@ -24,17 +23,13 @@ export function RevealText({
 }) {
   const reduce = useReducedMotion();
   const lines = text.split("\n");
-  const MotionTag = motion.create
-    ? (motion.create as any)(Tag)
-    : (motion as any)[Tag];
+  const StaticTag = Tag as any;
 
-  // Reduced motion: render statically, no animation wrappers.
   if (reduce) {
-    const StaticTag = Tag as any;
     return (
       <StaticTag className={className}>
-        {lines.map((line, i) => (
-          <span key={i} className="block">
+        {lines.map((line, index) => (
+          <span key={index} className="block">
             {line}
           </span>
         ))}
@@ -43,17 +38,23 @@ export function RevealText({
   }
 
   return (
-    <MotionTag className={cn("overflow-hidden", className)} aria-label={text}>
-      {lines.map((line, i) => (
-        <span key={i} className="block overflow-hidden" aria-hidden="true">
+    <StaticTag
+      className={clsx("overflow-hidden", className)}
+      aria-label={text}
+      data-reveal-text
+    >
+      {lines.map((line, index) => (
+        <span key={index} className="block overflow-hidden" aria-hidden="true">
           <motion.span
             className="block will-change-transform"
-            initial={{ y: "110%", opacity: 0 }}
-            whileInView={{ y: "0%", opacity: 1 }}
+            // Start visible in SSR/no-JS. The keyframes only play when the
+            // line enters the viewport; failure never leaves text hidden.
+            initial={{ y: 0, opacity: 1 }}
+            whileInView={{ y: ["110%", "0%"], opacity: [0.001, 1] }}
             viewport={{ once: true, margin: "-10% 0px" }}
             transition={{
               duration: 0.7,
-              delay: delay + i * stagger,
+              delay: delay + index * stagger,
               ease: [0.16, 1, 0.3, 1],
             }}
           >
@@ -61,6 +62,6 @@ export function RevealText({
           </motion.span>
         </span>
       ))}
-    </MotionTag>
+    </StaticTag>
   );
 }

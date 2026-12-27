@@ -1,10 +1,9 @@
 import type { SiteContent } from "@/lib/types";
 import { SectionHeading } from "@/components/primitives/SectionHeading";
-import { RevealText } from "@/components/primitives/RevealText";
 
 /**
- * About — expressive, first-person. Complete without a portrait (the layout
- * leans on oversized type and a pull-quote rather than a photo).
+ * About — expressive, first-person, and intentionally static so the copy is
+ * always visible, including with JavaScript or animations disabled.
  */
 export function About({ content }: { content: SiteContent["about"] }) {
   return (
@@ -19,29 +18,26 @@ export function About({ content }: { content: SiteContent["about"] }) {
         </div>
 
         <div className="grid gap-12 md:grid-cols-12">
-          {/* Pull statement — oversized, offset */}
+          {/* Supplied pull statement — always visible, never opacity-hidden. */}
           <div className="md:col-span-5">
-            <RevealText
-              as="p"
-              text={content.statement}
-              className="display-type text-statement text-[var(--off-white)]"
-            />
+            <p className="display-type whitespace-pre-line text-statement text-[var(--off-white)]">
+              {content.statement}
+            </p>
             <div
               aria-hidden="true"
               className="mt-8 h-px w-24 bg-[var(--accent-strong)]"
             />
           </div>
 
-          {/* Body copy */}
+          {/* Larger, brighter body copy for comfortable reading. */}
           <div className="space-y-6 md:col-span-6 md:col-start-7">
-            {content.body.map((para, i) => (
-              <RevealText
-                key={i}
-                as="p"
-                text={para}
-                delay={i * 0.05}
-                className="max-w-prose text-base leading-relaxed text-[var(--text-muted)]"
-              />
+            {content.body.map((paragraph, index) => (
+              <p
+                key={index}
+                className="max-w-prose text-lg leading-8 text-[var(--off-white)] md:text-xl"
+              >
+                {paragraph}
+              </p>
             ))}
           </div>
         </div>

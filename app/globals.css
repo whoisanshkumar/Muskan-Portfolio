@@ -150,7 +150,8 @@ body {
 }
 
 /* When JS-driven animations are disabled entirely, ensure content is visible */
-.no-js [data-reveal] {
+.no-js [data-reveal],
+.no-js [data-reveal-text] span {
   opacity: 1 !important;
   transform: none !important;
   clip-path: none !important;
