@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="MOTION 01">
+  <rect width="100%" height="100%" fill="#4A1025"/>
+  <defs><pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#D5D3D4" stroke-width="1" opacity="0.06"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/>
+  <rect x="960" y="495.00000000000006" width="448.00000000000006" height="448.00000000000006" fill="#64152F"/>
+     <line x1="0" y1="450" x2="1600" y2="450" stroke="#77777D" stroke-width="2" opacity="0.4"/>
+  <text x="128" y="108" font-family="Georgia, serif" font-size="72" fill="#F2EFF0" font-weight="bold" letter-spacing="2">MOTION 01</text>
+  <text x="128" y="188" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#77777D" letter-spacing="3">POSTER FRAME</text>
+  <text x="128" y="846" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#77777D" letter-spacing="2">PLACEHOLDER — REPLACE WITH REAL ARTWORK</text>
+</svg>

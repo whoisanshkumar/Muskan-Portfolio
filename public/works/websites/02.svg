@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="STUDIO SITE">
+  <rect width="100%" height="100%" fill="#32101E"/>
+  <defs><pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#D5D3D4" stroke-width="1" opacity="0.06"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="1120" cy="320" r="220" fill="#64152F" opacity="0.85"/>
+     <rect x="128" y="620" width="800" height="60" fill="#4A1025"/>
+  <text x="128" y="120" font-family="Georgia, serif" font-size="72" fill="#F2EFF0" font-weight="bold" letter-spacing="2">STUDIO SITE</text>
+  <text x="128" y="200" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#77777D" letter-spacing="3">HOMEPAGE</text>
+  <text x="128" y="940" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#77777D" letter-spacing="2">PLACEHOLDER — REPLACE WITH REAL ARTWORK</text>
+</svg>

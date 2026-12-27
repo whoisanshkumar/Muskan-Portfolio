@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="POSTER 02">
+  <rect width="100%" height="100%" fill="#171719"/>
+  <defs><pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#D5D3D4" stroke-width="1" opacity="0.06"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/>
+  <rect x="880.0000000000001" y="0" width="720" height="1200" fill="#32101E"/>
+     <rect x="160" y="240" width="560" height="420" fill="#64152F" opacity="0.7" transform="rotate(-8 432 444)"/>
+  <text x="128" y="144" font-family="Georgia, serif" font-size="72" fill="#F2EFF0" font-weight="bold" letter-spacing="2">POSTER 02</text>
+  <text x="128" y="224" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#77777D" letter-spacing="3">LANDSCAPE</text>
+  <text x="128" y="1128" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#77777D" letter-spacing="2">PLACEHOLDER — REPLACE WITH REAL ARTWORK</text>
+</svg>

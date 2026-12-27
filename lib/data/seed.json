@@ -1,0 +1,65 @@
+{
+  "site": {
+    "hero": {
+      "name": "MUSKAN YADAV",
+      "tagline": "Part code, part canvas, entirely driven by curiosity.",
+      "intro": "I build at the seam between logic and image — writing the systems that run, and designing the surfaces people feel. This is a working exhibition of that overlap."
+    },
+    "about": {
+      "heading": "About",
+      "body": [
+        "PLACEHOLDER COPY — replace with Muskan's first-person About text. The final copy should reflect creativity, technical curiosity, visual thinking, experimentation, and the balance of logic and artistic expression.",
+        "Keep this section personal and specific. Two or three short paragraphs read better than one long block. The portrait is optional; the layout is complete without it."
+      ]
+    },
+    "contact": {
+      "email": "hello@muskanyadav.example",
+      "socials": [
+        { "label": "Instagram", "href": "https://instagram.com/" },
+        { "label": "GitHub", "href": "https://github.com/" },
+        { "label": "LinkedIn", "href": "https://linkedin.com/" }
+      ]
+    },
+    "closing": {
+      "statement": "Curiosity is the only tool I never put down."
+    }
+  },
+  "skills": [
+    { "id": "sk-prog-1", "category": "Programming & Web", "name": "Java", "description": "Application and backend development.", "sortOrder": 1, "isPublished": true },
+    { "id": "sk-prog-2", "category": "Programming & Web", "name": "Python", "description": "Scripting, automation and data work.", "sortOrder": 2, "isPublished": true },
+    { "id": "sk-prog-3", "category": "Programming & Web", "name": "C", "description": "Systems-level fundamentals.", "sortOrder": 3, "isPublished": true },
+    { "id": "sk-prog-4", "category": "Programming & Web", "name": "SQL", "description": "Relational data modelling and queries.", "sortOrder": 4, "isPublished": true },
+    { "id": "sk-web-1", "category": "Programming & Web", "name": "HTML", "description": "Semantic, accessible markup.", "sortOrder": 5, "isPublished": true },
+    { "id": "sk-web-2", "category": "Programming & Web", "name": "CSS", "description": "Layout, type and motion systems.", "sortOrder": 6, "isPublished": true },
+    { "id": "sk-web-3", "category": "Programming & Web", "name": "JavaScript", "description": "Interactive front-end behaviour.", "sortOrder": 7, "isPublished": true },
+    { "id": "sk-web-4", "category": "Programming & Web", "name": "React", "description": "Component-driven interfaces.", "sortOrder": 8, "isPublished": true },
+    { "id": "sk-web-5", "category": "Programming & Web", "name": "Linux (basics)", "description": "Shell, filesystems and deployment.", "sortOrder": 9, "isPublished": true },
+    { "id": "sk-des-1", "category": "Design & Creative Tools", "name": "Tool — pending", "description": "PLACEHOLDER: supply design/creative software names.", "sortOrder": 10, "isPublished": false },
+    { "id": "sk-mot-1", "category": "Motion & Animation", "name": "Tool — pending", "description": "PLACEHOLDER: supply motion/animation software names.", "sortOrder": 11, "isPublished": false }
+  ],
+  "categories": [
+    { "id": "cat-posters", "slug": "posters", "name": "Posters & Graphic Design", "sortOrder": 1 },
+    { "id": "cat-motion", "slug": "motion", "name": "Motion Design", "sortOrder": 2 },
+    { "id": "cat-web", "slug": "websites", "name": "Website Development", "sortOrder": 3 },
+    { "id": "cat-tshirt", "slug": "tshirts", "name": "T-shirt Designs", "sortOrder": 4 }
+  ],
+  "artworks": [
+    { "id": "aw-01", "categoryId": "cat-posters", "title": "Untitled Poster 01", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/01.svg", "width": 1200, "height": 1600, "altText": "Placeholder poster composition in wine and oxblood tones (replace with real artwork).", "isPublished": true, "sortOrder": 1 },
+    { "id": "aw-02", "categoryId": "cat-posters", "title": "Untitled Poster 02", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/02.svg", "width": 1600, "height": 1200, "altText": "Placeholder poster composition, wide format (replace with real artwork).", "isPublished": true, "sortOrder": 2 },
+    { "id": "aw-03", "categoryId": "cat-posters", "title": "Untitled Poster 03", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/03.svg", "width": 1200, "height": 1500, "altText": "Placeholder poster composition, portrait format (replace with real artwork).", "isPublished": true, "sortOrder": 3 },
+    { "id": "aw-04", "categoryId": "cat-posters", "title": "Untitled Poster 04", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/04.svg", "width": 1400, "height": 1400, "altText": "Placeholder poster composition, square format (replace with real artwork).", "isPublished": true, "sortOrder": 4 },
+    { "id": "aw-05", "categoryId": "cat-posters", "title": "Untitled Poster 05", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/05.svg", "width": 1200, "height": 1700, "altText": "Placeholder poster composition, tall format (replace with real artwork).", "isPublished": true, "sortOrder": 5 },
+    { "id": "aw-06", "categoryId": "cat-posters", "title": "Untitled Poster 06", "description": "PLACEHOLDER artwork — replace with real poster and copy.", "imagePath": "/works/posters/06.svg", "width": 1600, "height": 1000, "altText": "Placeholder poster composition, panoramic format (replace with real artwork).", "isPublished": true, "sortOrder": 6 }
+  ],
+  "motionPieces": [
+    { "id": "mo-01", "title": "Motion Reel 01", "description": "PLACEHOLDER: no motion files supplied yet. This card shows a labelled placeholder until real previews are added.", "previewVideoPath": null, "posterPath": "/works/motion/01-poster.svg", "fullVideoPath": null, "durationSeconds": null, "isPublished": true, "sortOrder": 1 }
+  ],
+  "websites": [
+    { "id": "wb-01", "title": "Fashion Boutique Site", "role": "Design & Build", "stack": ["Next.js", "TypeScript", "CSS"], "liveUrl": "https://example.com", "summary": "PLACEHOLDER: replace with the real fashion website URL and approved copy before publishing.", "heroImagePath": "/works/websites/01.svg", "isPublished": true, "sortOrder": 1 },
+    { "id": "wb-02", "title": "Studio Landing Page", "role": "Front-end", "stack": ["React", "Framer Motion"], "liveUrl": "https://example.com", "summary": "PLACEHOLDER: replace with a real website case study.", "heroImagePath": "/works/websites/02.svg", "isPublished": true, "sortOrder": 2 }
+  ],
+  "tshirts": [
+    { "id": "ts-01", "title": "Tee — Mark I", "description": "PLACEHOLDER: replace with real t-shirt design copy.", "frontImagePath": "/works/tshirts/01-front.svg", "backImagePath": "/works/tshirts/01-back.svg", "isPublished": true, "sortOrder": 1 },
+    { "id": "ts-02", "title": "Tee — Mark II", "description": "PLACEHOLDER: replace with real t-shirt design copy.", "frontImagePath": "/works/tshirts/02-front.svg", "backImagePath": "/works/tshirts/02-back.svg", "isPublished": true, "sortOrder": 2 }
+  ]
+}
