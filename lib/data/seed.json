@@ -235,10 +235,29 @@
       "stack": ["HTML5", "CSS3"],
       "liveUrl": "https://muskan-0410.github.io/Slay/",
       "summary": "A modern, responsive front-end landing page built using HTML and CSS. This project focuses on clean UI, typography, and layout fundamentals.",
-      "heroImagePath": null,
+      "heroImagePath": "/works/websites/slay-screenshot.png",
       "isPublished": true,
       "sortOrder": 1
     }
   ],
-  "tshirts": []
+  "tshirts": [
+    {
+      "id": "tee-01",
+      "title": "पवित्र पापी — T-shirt Design",
+      "frontImagePath": "/works/tshirts/pavitra-paapi-front.jpg",
+      "backImagePath": null,
+      "description": null,
+      "isPublished": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "tee-02",
+      "title": "Floral Portrait — T-shirt Design",
+      "frontImagePath": "/works/tshirts/floral-portrait-front.jpg",
+      "backImagePath": null,
+      "description": null,
+      "isPublished": true,
+      "sortOrder": 2
+    }
+  ]
 }

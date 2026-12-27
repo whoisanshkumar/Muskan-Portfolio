@@ -67,8 +67,9 @@ Real assets have been imported from Muskan's supplied Drive folder:
 - **9 posters**, **2 YouTube thumbnails**, and **1 Instagram creative**
 - **3 motion pieces** with real poster frames, optimized muted previews, and
   original full-quality videos
-- The **Slay fashion website** URL, confirmed HTML5/CSS3 stack, and supplied
-  project summary
+- The **Slay fashion website** URL, confirmed HTML5/CSS3 stack, supplied
+  project summary, and Drive homepage screenshot
+- **Two supplied T-shirt front-view mockups** (no back views were supplied)
 - Muskan's supplied **About copy** and **Creative & Design / Technical** skills
 - A social-sharing image built from the supplied name, tagline, and artwork
 
@@ -81,12 +82,13 @@ are approved; contact currently shows Muskan's supplied email only.
 ## Open items to confirm before publishing
 
 - [x] Hero introduction and closing copy approved
-- [ ] Review imported artwork titles, descriptions, and alt text
-- [ ] Approved Slay homepage screenshot (live URL is confirmed)
+- [ ] Review imported artwork/motion titles, descriptions, alt text, and mappings
+- [ ] Approve the provisional T-shirt titles and Slay project copy
+- [x] Slay homepage screenshot imported from Drive
 - [x] Contact links decided: supplied email only; generic social links removed
-- [ ] T-shirt designs (none were present in the supplied folder)
+- [x] Two T-shirt front-view mockups supplied; no back views were provided
 - [ ] Portrait (optional) and treatment
-- [ ] Domain name and Supabase project confirmation
+- [ ] Supabase project confirmation; Vercel domain selected for initial launch
 
 The Vercel project `muskan-portfolio` has been created and linked to this
 repository. No production deployment is currently live.

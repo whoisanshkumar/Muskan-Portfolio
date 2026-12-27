@@ -46,8 +46,23 @@ full player. Display durations in the data are rounded to whole seconds.
 - **Confirmed stack:** HTML5, CSS3
 - **Summary source:** the repository README supplied by Muskan
 
-The URL, stack, and summary are now real. `heroImagePath` remains `null` until
-an approved homepage screenshot is supplied; the UI labels this explicitly.
+The URL, stack, and summary are now real. The supplied Drive file
+`slay_screenshot.png` is stored at `public/works/websites/slay-screenshot.png`
+and connected to `heroImagePath`. The screenshot uses `object-contain` so the
+full image is preserved rather than cropped. Project copy still requires
+Muskan's review before production.
+
+## Supplied T-shirt mockups
+
+| Uploaded file | Site file | View |
+| --- | --- | --- |
+| `8b0b7f70-ee24-4f20-aa76-e49160537bcb.jpg` | `public/works/tshirts/pavitra-paapi-front.jpg` | Front mockup; editor capture |
+| `TeeDesign.jpg` | `public/works/tshirts/floral-portrait-front.jpg` | Front mockup; reference inset |
+
+Both public files are byte-identical to the uploads and retain their original
+dimensions. No back views were supplied, so no front/back toggle is shown.
+The two display titles are provisional pending Muskan's review; descriptions
+are intentionally `null` rather than invented copy.
 
 ## About and skills
 
@@ -67,9 +82,8 @@ published.
 
 ## Still needed before production
 
-- Review/approval of imported titles, descriptions, and alt text
-- Approved Slay homepage screenshot
-- Any t-shirt designs (none were present in the Drive folder)
+- Review/approval of imported artwork/motion titles, descriptions, alt text, and mappings
+- Approval of the provisional T-shirt titles and Slay project copy
 - Optional portrait and treatment
-- Custom domain, if desired
 - Supabase project creation confirmation
+- Set `NEXT_PUBLIC_SITE_URL` to the Vercel production URL (Vercel domain approved for initial launch)

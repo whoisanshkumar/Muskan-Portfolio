@@ -62,7 +62,7 @@ export function Websites({ websites }: { websites: Website[] }) {
                             alt={`${site.title} — homepage screenshot`}
                             fill
                             sizes="(max-width: 768px) 100vw, 58vw"
-                            className="object-cover object-top transition-transform duration-700 ease-out-expo group-hover:scale-[1.02]"
+                            className="object-contain object-top transition-transform duration-700 ease-out-expo group-hover:scale-[1.02]"
                           />
                         ) : (
                           <div className="flex h-full items-center justify-center bg-[var(--wine)]">
