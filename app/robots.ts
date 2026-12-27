@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
   const base =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://muskanyadav.example";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://muskan-portfolio-sepia.vercel.app";
   return {
     rules: {
       userAgent: "*",

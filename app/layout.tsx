@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://muskanyadav.example";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://muskan-portfolio-sepia.vercel.app";
 const siteName = process.env.NEXT_PUBLIC_SITE_NAME || "Muskan Yadav";
 
 export const metadata: Metadata = {

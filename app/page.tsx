@@ -43,7 +43,7 @@ export default async function HomePage() {
       .split(" ")
       .map((w) => w.charAt(0) + w.slice(1).toLowerCase())
       .join(" "),
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://muskanyadav.example",
+    url: process.env.NEXT_PUBLIC_SITE_URL || "https://muskan-portfolio-sepia.vercel.app",
     email: `mailto:${site.contact.email}`,
     description: site.hero.tagline,
     jobTitle: "Designer & Developer",
