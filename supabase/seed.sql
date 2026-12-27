@@ -16,18 +16,23 @@ insert into public.categories (id, slug, name, sort_order) values
 on conflict (id) do nothing;
 
 -- ── Skills ──
+-- Names and proficiency labels supplied by Muskan. Descriptions are intentionally
+-- NULL rather than inventing expertise. HTML, CSS, and JavaScript are separate
+-- rows so each can be edited independently in the dashboard.
 insert into public.skills (id, category, name, description, sort_order, is_published) values
-  ('a0000000-0000-0000-0000-000000000001', 'Programming & Web', 'Java',           'Application and backend development.',   1, true),
-  ('a0000000-0000-0000-0000-000000000002', 'Programming & Web', 'Python',         'Scripting, automation and data work.',   2, true),
-  ('a0000000-0000-0000-0000-000000000003', 'Programming & Web', 'C',              'Systems-level fundamentals.',            3, true),
-  ('a0000000-0000-0000-0000-000000000004', 'Programming & Web', 'SQL',            'Relational data modelling and queries.', 4, true),
-  ('a0000000-0000-0000-0000-000000000005', 'Programming & Web', 'HTML',           'Semantic, accessible markup.',           5, true),
-  ('a0000000-0000-0000-0000-000000000006', 'Programming & Web', 'CSS',            'Layout, type and motion systems.',       6, true),
-  ('a0000000-0000-0000-0000-000000000007', 'Programming & Web', 'JavaScript',     'Interactive front-end behaviour.',       7, true),
-  ('a0000000-0000-0000-0000-000000000008', 'Programming & Web', 'React',          'Component-driven interfaces.',           8, true),
-  ('a0000000-0000-0000-0000-000000000009', 'Programming & Web', 'Linux (basics)', 'Shell, filesystems and deployment.',     9, true),
-  ('a0000000-0000-0000-0000-000000000010', 'Design & Creative Tools', 'Tool — pending', 'PLACEHOLDER: supply design software names.', 10, false),
-  ('a0000000-0000-0000-0000-000000000011', 'Motion & Animation',      'Tool — pending', 'PLACEHOLDER: supply motion software names.', 11, false)
+  ('a0000000-0000-0000-0000-000000000001', 'Creative & Design', 'Graphic Design', null, 1, true),
+  ('a0000000-0000-0000-0000-000000000002', 'Creative & Design', 'Poster & Promotional Design', null, 2, true),
+  ('a0000000-0000-0000-0000-000000000003', 'Creative & Design', 'Canva', null, 3, true),
+  ('a0000000-0000-0000-0000-000000000004', 'Creative & Design', 'Visual Communication', null, 4, true),
+  ('a0000000-0000-0000-0000-000000000005', 'Creative & Design', 'Creative Ideation', null, 5, true),
+  ('a0000000-0000-0000-0000-000000000006', 'Creative & Design', 'Branding & Aesthetic Development', null, 6, true),
+  ('a0000000-0000-0000-0000-000000000007', 'Technical', 'HTML', null, 7, true),
+  ('a0000000-0000-0000-0000-000000000008', 'Technical', 'CSS', null, 8, true),
+  ('a0000000-0000-0000-0000-000000000009', 'Technical', 'JavaScript', null, 9, true),
+  ('a0000000-0000-0000-0000-000000000010', 'Technical', 'React.js (Learning)', null, 10, true),
+  ('a0000000-0000-0000-0000-000000000011', 'Technical', 'Java', null, 11, true),
+  ('a0000000-0000-0000-0000-000000000012', 'Technical', 'Python (Basic)', null, 12, true),
+  ('a0000000-0000-0000-0000-000000000013', 'Technical', 'SQL', null, 13, true)
 on conflict (id) do nothing;
 
 -- ── Static artwork: posters, thumbnails, and Instagram creatives ──

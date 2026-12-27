@@ -69,6 +69,7 @@ Real assets have been imported from Muskan's supplied Drive folder:
   original full-quality videos
 - The **Slay fashion website** URL, confirmed HTML5/CSS3 stack, and supplied
   project summary
+- Muskan's supplied **About copy** and **Creative & Design / Technical** skills
 - A social-sharing image built from the supplied name, tagline, and artwork
 
 See `docs/CONTENT-SOURCES.md` for the complete source-to-site file map.
@@ -78,10 +79,9 @@ non-asset placeholder copy must be reviewed or replaced before production.
 
 ## Open items to confirm before publishing
 
-- [ ] Final About / hero / closing copy
+- [ ] Final hero introduction and closing copy (About is now supplied)
 - [ ] Review imported artwork titles, descriptions, and alt text
 - [ ] Approved Slay homepage screenshot (live URL is confirmed)
-- [ ] Full list of design & animation software names; review skill descriptions
 - [ ] Contact email + full social links
 - [ ] T-shirt designs (none were present in the supplied folder)
 - [ ] Portrait (optional) and treatment

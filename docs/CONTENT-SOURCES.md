@@ -49,12 +49,20 @@ full player. Display durations in the data are rounded to whole seconds.
 The URL, stack, and summary are now real. `heroImagePath` remains `null` until
 an approved homepage screenshot is supplied; the UI labels this explicitly.
 
+## About and skills
+
+Muskan supplied the final About copy directly in chat. It is stored in
+`lib/data/seed.json` under `site.about`, including the emphasized closing
+statement. The Skills section now uses her supplied **Creative & Design** and
+**Technical** categories. React.js is labelled **Learning** and Python is
+labelled **Basic**. HTML, CSS, and JavaScript are separate editable rows.
+Skill descriptions are intentionally `null`; no proficiency claims were invented.
+
 ## Still needed before production
 
-- Final hero introduction, About, and closing copy
+- Final hero introduction and closing copy
 - Review/approval of imported titles, descriptions, and alt text
 - Contact email and full social URLs
-- Design and motion software names; review of skill descriptions
 - Approved Slay homepage screenshot
 - Any t-shirt designs (none were present in the Drive folder)
 - Optional portrait and treatment

@@ -6,10 +6,13 @@
       "intro": "I build at the seam between logic and image — writing the systems that run, and designing the surfaces people feel. This is a working exhibition of that overlap."
     },
     "about": {
-      "heading": "About",
+      "heading": "A little about me...",
+      "statement": "I like making things.\nI like making them pretty.\nAnd I really like making them work. ♡",
       "body": [
-        "PLACEHOLDER COPY — replace with Muskan's first-person About text. The final copy should reflect creativity, technical curiosity, visual thinking, experimentation, and the balance of logic and artistic expression.",
-        "Keep this section personal and specific. Two or three short paragraphs read better than one long block. The portrait is optional; the layout is complete without it."
+        "Hey, I'm Muskan! A creative mind with a soft spot for good design, interesting ideas and making things look a little less ordinary.",
+        "I'm somewhere between writing code, designing websites, creating posters and coming up with T-shirt designs I probably don't need but absolutely want to make.",
+        "I love experimenting with colours, playing around with layouts, turning random ideas into visuals and building things that are not just functional but have a personality of their own.",
+        "I'm a designer, a web developer, a T-shirt design enthusiast and basically someone who finds too many ways to be creative."
       ]
     },
     "contact": {
@@ -25,17 +28,19 @@
     }
   },
   "skills": [
-    { "id": "sk-prog-1", "category": "Programming & Web", "name": "Java", "description": "Application and backend development.", "sortOrder": 1, "isPublished": true },
-    { "id": "sk-prog-2", "category": "Programming & Web", "name": "Python", "description": "Scripting, automation and data work.", "sortOrder": 2, "isPublished": true },
-    { "id": "sk-prog-3", "category": "Programming & Web", "name": "C", "description": "Systems-level fundamentals.", "sortOrder": 3, "isPublished": true },
-    { "id": "sk-prog-4", "category": "Programming & Web", "name": "SQL", "description": "Relational data modelling and queries.", "sortOrder": 4, "isPublished": true },
-    { "id": "sk-web-1", "category": "Programming & Web", "name": "HTML", "description": "Semantic, accessible markup.", "sortOrder": 5, "isPublished": true },
-    { "id": "sk-web-2", "category": "Programming & Web", "name": "CSS", "description": "Layout, type and motion systems.", "sortOrder": 6, "isPublished": true },
-    { "id": "sk-web-3", "category": "Programming & Web", "name": "JavaScript", "description": "Interactive front-end behaviour.", "sortOrder": 7, "isPublished": true },
-    { "id": "sk-web-4", "category": "Programming & Web", "name": "React", "description": "Component-driven interfaces.", "sortOrder": 8, "isPublished": true },
-    { "id": "sk-web-5", "category": "Programming & Web", "name": "Linux (basics)", "description": "Shell, filesystems and deployment.", "sortOrder": 9, "isPublished": true },
-    { "id": "sk-des-1", "category": "Design & Creative Tools", "name": "Tool — pending", "description": "PLACEHOLDER: supply design/creative software names.", "sortOrder": 10, "isPublished": false },
-    { "id": "sk-mot-1", "category": "Motion & Animation", "name": "Tool — pending", "description": "PLACEHOLDER: supply motion/animation software names.", "sortOrder": 11, "isPublished": false }
+    { "id": "sk-creative-1", "category": "Creative & Design", "name": "Graphic Design", "description": null, "sortOrder": 1, "isPublished": true },
+    { "id": "sk-creative-2", "category": "Creative & Design", "name": "Poster & Promotional Design", "description": null, "sortOrder": 2, "isPublished": true },
+    { "id": "sk-creative-3", "category": "Creative & Design", "name": "Canva", "description": null, "sortOrder": 3, "isPublished": true },
+    { "id": "sk-creative-4", "category": "Creative & Design", "name": "Visual Communication", "description": null, "sortOrder": 4, "isPublished": true },
+    { "id": "sk-creative-5", "category": "Creative & Design", "name": "Creative Ideation", "description": null, "sortOrder": 5, "isPublished": true },
+    { "id": "sk-creative-6", "category": "Creative & Design", "name": "Branding & Aesthetic Development", "description": null, "sortOrder": 6, "isPublished": true },
+    { "id": "sk-tech-1", "category": "Technical", "name": "HTML", "description": null, "sortOrder": 7, "isPublished": true },
+    { "id": "sk-tech-2", "category": "Technical", "name": "CSS", "description": null, "sortOrder": 8, "isPublished": true },
+    { "id": "sk-tech-3", "category": "Technical", "name": "JavaScript", "description": null, "sortOrder": 9, "isPublished": true },
+    { "id": "sk-tech-4", "category": "Technical", "name": "React.js (Learning)", "description": null, "sortOrder": 10, "isPublished": true },
+    { "id": "sk-tech-5", "category": "Technical", "name": "Java", "description": null, "sortOrder": 11, "isPublished": true },
+    { "id": "sk-tech-6", "category": "Technical", "name": "Python (Basic)", "description": null, "sortOrder": 12, "isPublished": true },
+    { "id": "sk-tech-7", "category": "Technical", "name": "SQL", "description": null, "sortOrder": 13, "isPublished": true }
   ],
   "categories": [
     { "id": "cat-posters", "slug": "posters", "name": "Poster Design", "sortOrder": 1 },

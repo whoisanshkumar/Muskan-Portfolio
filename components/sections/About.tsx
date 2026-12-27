@@ -23,7 +23,7 @@ export function About({ content }: { content: SiteContent["about"] }) {
           <div className="md:col-span-5">
             <RevealText
               as="p"
-              text={"Logic on one side.\nInstinct on the other.\nI live in the seam."}
+              text={content.statement}
               className="display-type text-statement text-[var(--off-white)]"
             />
             <div

@@ -163,9 +163,8 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 ## 9. Pre-launch checklist
 
 - [ ] Review/approve the imported Drive assets, titles, descriptions, and alt text
-- [ ] Replace the remaining placeholder hero/About/closing/skill copy
+- [ ] Replace the remaining placeholder hero/closing copy (About and skills are supplied)
 - [ ] Supply an approved Slay homepage screenshot (URL and summary are confirmed)
-- [ ] Add real design/motion software names to `skills`
 - [ ] Set contact email + full social links
 - [ ] Supply any t-shirt designs (none were in the Drive folder)
 - [ ] Connect Supabase, run migrations + seed, verify RLS (anon can't read drafts or messages)

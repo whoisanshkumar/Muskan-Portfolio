@@ -73,6 +73,7 @@ export type SiteContent = {
   };
   about: {
     heading: string;
+    statement: string;
     body: string[];
   };
   contact: {
