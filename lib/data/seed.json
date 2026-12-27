@@ -1,0 +1,263 @@
+{
+  "site": {
+    "hero": {
+      "name": "MUSKAN YADAV",
+      "tagline": "Part code, part canvas, entirely driven by curiosity.",
+      "intro": "I build at the seam between logic and image — writing the systems that run, and designing the surfaces people feel. This is a working exhibition of that overlap."
+    },
+    "about": {
+      "heading": "A little about me...",
+      "statement": "I like making things.\nI like making them pretty.\nAnd I really like making them work. ♡",
+      "body": [
+        "Hey, I'm Muskan! A creative mind with a soft spot for good design, interesting ideas and making things look a little less ordinary.",
+        "I'm somewhere between writing code, designing websites, creating posters and coming up with T-shirt designs I probably don't need but absolutely want to make.",
+        "I love experimenting with colours, playing around with layouts, turning random ideas into visuals and building things that are not just functional but have a personality of their own.",
+        "I'm a designer, a web developer, a T-shirt design enthusiast and basically someone who finds too many ways to be creative."
+      ]
+    },
+    "contact": {
+      "email": "yadavmuskan844@gmail.com",
+      "socials": []
+    },
+    "closing": {
+      "statement": "Curiosity is the only tool I never put down."
+    }
+  },
+  "skills": [
+    { "id": "sk-creative-1", "category": "Creative & Design", "name": "Graphic Design", "description": null, "sortOrder": 1, "isPublished": true },
+    { "id": "sk-creative-2", "category": "Creative & Design", "name": "Poster & Promotional Design", "description": null, "sortOrder": 2, "isPublished": true },
+    { "id": "sk-creative-3", "category": "Creative & Design", "name": "Canva", "description": null, "sortOrder": 3, "isPublished": true },
+    { "id": "sk-creative-4", "category": "Creative & Design", "name": "Visual Communication", "description": null, "sortOrder": 4, "isPublished": true },
+    { "id": "sk-creative-5", "category": "Creative & Design", "name": "Creative Ideation", "description": null, "sortOrder": 5, "isPublished": true },
+    { "id": "sk-creative-6", "category": "Creative & Design", "name": "Branding & Aesthetic Development", "description": null, "sortOrder": 6, "isPublished": true },
+    { "id": "sk-tech-1", "category": "Technical", "name": "HTML", "description": null, "sortOrder": 7, "isPublished": true },
+    { "id": "sk-tech-2", "category": "Technical", "name": "CSS", "description": null, "sortOrder": 8, "isPublished": true },
+    { "id": "sk-tech-3", "category": "Technical", "name": "JavaScript", "description": null, "sortOrder": 9, "isPublished": true },
+    { "id": "sk-tech-4", "category": "Technical", "name": "React.js (Learning)", "description": null, "sortOrder": 10, "isPublished": true },
+    { "id": "sk-tech-5", "category": "Technical", "name": "Java", "description": null, "sortOrder": 11, "isPublished": true },
+    { "id": "sk-tech-6", "category": "Technical", "name": "Python (Basic)", "description": null, "sortOrder": 12, "isPublished": true },
+    { "id": "sk-tech-7", "category": "Technical", "name": "SQL", "description": null, "sortOrder": 13, "isPublished": true }
+  ],
+  "categories": [
+    { "id": "cat-posters", "slug": "posters", "name": "Poster Design", "isPublished": true, "sortOrder": 1 },
+    { "id": "cat-thumbnails", "slug": "thumbnails", "name": "YouTube Thumbnails", "isPublished": true, "sortOrder": 2 },
+    { "id": "cat-instagram", "slug": "instagram", "name": "Instagram Creatives", "isPublished": true, "sortOrder": 3 },
+    { "id": "cat-motion", "slug": "motion", "name": "Motion Design", "isPublished": true, "sortOrder": 4 },
+    { "id": "cat-web", "slug": "websites", "name": "Website Development", "isPublished": true, "sortOrder": 5 },
+    { "id": "cat-tshirt", "slug": "tshirts", "name": "T-shirt Designs", "isPublished": true, "sortOrder": 6 }
+  ],
+  "artworks": [
+    {
+      "id": "aw-01",
+      "categoryId": "cat-posters",
+      "title": "Concert Night",
+      "description": "GLA University Saarthi poster for a Chase Atlantic concert night, dated 1 January 2025 at K.C. Ground.",
+      "imagePath": "/works/posters/concert-night.png",
+      "width": 1587,
+      "height": 2244,
+      "altText": "Concert Night poster with red stage lighting, Chase Atlantic branding, and GLA University event details.",
+      "isPublished": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "aw-02",
+      "categoryId": "cat-posters",
+      "title": "Uljhan Se Suljhan Tak — Teal",
+      "description": "Mental-health and anxiety-management workshop poster using a teal palette and an illustrated counselling scene.",
+      "imagePath": "/works/posters/uljhan-se-suljhan-tak-teal.jpg",
+      "width": 1587,
+      "height": 2244,
+      "altText": "Teal Uljhan Se Suljhan Tak workshop poster with an illustrated counselling scene and GLA University branding.",
+      "isPublished": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "aw-03",
+      "categoryId": "cat-posters",
+      "title": "Uljhan Se Suljhan Tak — Pink",
+      "description": "Pink edition of the Uljhan Se Suljhan Tak mental-health workshop poster, with head silhouettes and line illustrations.",
+      "imagePath": "/works/posters/uljhan-se-suljhan-tak-pink.jpg",
+      "width": 1587,
+      "height": 2245,
+      "altText": "Pink mental-health workshop poster with two head silhouettes, tangled line artwork, and GLA University branding.",
+      "isPublished": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "aw-04",
+      "categoryId": "cat-posters",
+      "title": "Gottlich — We Are Open",
+      "description": "Opening announcement for Gottlich Pizzeria & Cafe, featuring pizza photography, a menu QR code, and contact details.",
+      "imagePath": "/works/posters/gottlich-we-are-open.jpg",
+      "width": 1080,
+      "height": 1920,
+      "altText": "Gottlich Pizzeria and Cafe opening poster with a large pizza, We Are Open typography, and a menu QR code.",
+      "isPublished": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "aw-05",
+      "categoryId": "cat-posters",
+      "title": "15 August — Independence Day",
+      "description": "GLA University Students’ Welfare poster celebrating 15 August with a large numeral over the Indian tricolour.",
+      "imagePath": "/works/posters/independence-day.jpg",
+      "width": 1080,
+      "height": 1080,
+      "altText": "Independence Day poster with a large blue 15 August numeral over saffron, white, and green clouds.",
+      "isPublished": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "aw-06",
+      "categoryId": "cat-posters",
+      "title": "McDonald’s — Fresh & Trending",
+      "description": "McDonald’s ‘Fresh & Trending’ promotional creative with food photography and McDelivery packaging.",
+      "imagePath": "/works/posters/mcdonalds-fresh-and-trending.jpg",
+      "width": 1080,
+      "height": 1080,
+      "altText": "McDonald’s promotional poster with a burger, fries, Coca-Cola, chicken pieces, and McDelivery bag.",
+      "isPublished": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "aw-07",
+      "categoryId": "cat-posters",
+      "title": "No Smoking",
+      "description": "Anti-smoking poster combining a burning cigarette, smoke, and graveyard imagery.",
+      "imagePath": "/works/posters/no-smoking.jpg",
+      "width": 1587,
+      "height": 2244,
+      "altText": "No Smoking poster with a burning cigarette, dark smoke, a no-smoking symbol, and graveyard silhouettes.",
+      "isPublished": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "aw-08",
+      "categoryId": "cat-posters",
+      "title": "One Teekha Look",
+      "description": "Illustrated fashion poster reading ‘One Teekha Look and You’re Lit!’",
+      "imagePath": "/works/posters/one-teekha-look.jpg",
+      "width": 1556,
+      "height": 2000,
+      "altText": "Illustrated poster of a woman in traditional Indian clothing with One Teekha Look and You’re Lit banners.",
+      "isPublished": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "aw-09",
+      "categoryId": "cat-posters",
+      "title": "Dil Bhi Laal, Vibe Bhi Laal",
+      "description": "Pink typographic illustration reading ‘Dil Bhi Laal, Vibe Bhi Laal,’ framed by red chillies.",
+      "imagePath": "/works/posters/dil-bhi-laal.jpg",
+      "width": 1414,
+      "height": 2000,
+      "altText": "Pink Dil Bhi Laal Vibe Bhi Laal poster with an illustrated woman’s portrait and red chilli borders.",
+      "isPublished": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "aw-10",
+      "categoryId": "cat-thumbnails",
+      "title": "Accept This — YouTube Thumbnail",
+      "description": "Freelance YouTube thumbnail built around the phrase ‘Accept This’ and a three-person photo composition.",
+      "imagePath": "/works/thumbnails/accept-this.png",
+      "width": 1280,
+      "height": 720,
+      "altText": "YouTube thumbnail with large yellow Accept This typography and three people in a split photo composition.",
+      "isPublished": true,
+      "sortOrder": 10
+    },
+    {
+      "id": "aw-11",
+      "categoryId": "cat-thumbnails",
+      "title": "Not Loneliness — YouTube Thumbnail",
+      "description": "Freelance YouTube thumbnail built around the phrase ‘Not Loneliness’ and a three-person photo composition.",
+      "imagePath": "/works/thumbnails/not-loneliness.png",
+      "width": 1280,
+      "height": 720,
+      "altText": "YouTube thumbnail with large yellow Not Loneliness typography and three people in a split photo composition.",
+      "isPublished": true,
+      "sortOrder": 11
+    },
+    {
+      "id": "aw-12",
+      "categoryId": "cat-instagram",
+      "title": "Slay — Red Editorial",
+      "description": "Instagram creative for Slay using red fashion editorial imagery and a social-post layout.",
+      "imagePath": "/works/instagram/slay-red-editorial.jpg",
+      "width": 1080,
+      "height": 1350,
+      "altText": "Instagram post mockup for @slay featuring red fashion editorial photos and social interface elements.",
+      "isPublished": true,
+      "sortOrder": 12
+    }
+  ],
+  "motionPieces": [
+    {
+      "id": "mo-01",
+      "title": "New Drops!",
+      "description": "Slay fashion creative with ‘New Look’ typography, a safety-pin motif, and a shop-now message.",
+      "previewVideoPath": "/works/motion/new-drops-preview.mp4",
+      "posterPath": "/works/motion/new-drops-poster.jpg",
+      "fullVideoPath": "/works/motion/new-drops-full.mp4",
+      "durationSeconds": 10,
+      "isPublished": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "mo-02",
+      "title": "Camstyle",
+      "description": "Fashion portrait presented inside a digital-camera interface.",
+      "previewVideoPath": "/works/motion/camstyle-preview.mp4",
+      "posterPath": "/works/motion/camstyle-poster.jpg",
+      "fullVideoPath": "/works/motion/camstyle-full.mp4",
+      "durationSeconds": 9,
+      "isPublished": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "mo-03",
+      "title": "New Trends",
+      "description": "Editorial fashion visual featuring a white outfit and boots in a garden setting.",
+      "previewVideoPath": "/works/motion/new-trends-preview.mp4",
+      "posterPath": "/works/motion/new-trends-poster.jpg",
+      "fullVideoPath": "/works/motion/new-trends-full.mp4",
+      "durationSeconds": 11,
+      "isPublished": true,
+      "sortOrder": 3
+    }
+  ],
+  "websites": [
+    {
+      "id": "wb-01",
+      "title": "Slay — Fashion Landing Page",
+      "role": "Front-end Development",
+      "stack": ["HTML5", "CSS3"],
+      "liveUrl": "https://muskan-0410.github.io/Slay/",
+      "summary": "A modern, responsive front-end landing page built using HTML and CSS. This project focuses on clean UI, typography, and layout fundamentals.",
+      "heroImagePath": "/works/websites/slay-screenshot.png",
+      "isPublished": true,
+      "sortOrder": 1
+    }
+  ],
+  "tshirts": [
+    {
+      "id": "tee-01",
+      "title": "पवित्र पापी — T-shirt Design",
+      "frontImagePath": "/works/tshirts/pavitra-paapi-front.jpg",
+      "backImagePath": null,
+      "description": null,
+      "isPublished": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "tee-02",
+      "title": "Floral Portrait — T-shirt Design",
+      "frontImagePath": "/works/tshirts/floral-portrait-front.jpg",
+      "backImagePath": null,
+      "description": null,
+      "isPublished": true,
+      "sortOrder": 2
+    }
+  ]
+}
