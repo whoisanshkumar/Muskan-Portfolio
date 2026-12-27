@@ -74,15 +74,16 @@ Real assets have been imported from Muskan's supplied Drive folder:
 
 See `docs/CONTENT-SOURCES.md` for the complete source-to-site file map.
 
-**Written personal copy and several content items are still pending.** Existing
-non-asset placeholder copy must be reviewed or replaced before production.
+**Some content items are still pending.** Imported artwork metadata must be
+reviewed or replaced before production. The hero introduction and closing copy
+are approved; contact currently shows Muskan's supplied email only.
 
 ## Open items to confirm before publishing
 
-- [ ] Final hero introduction and closing copy (About is now supplied)
+- [x] Hero introduction and closing copy approved
 - [ ] Review imported artwork titles, descriptions, and alt text
 - [ ] Approved Slay homepage screenshot (live URL is confirmed)
-- [ ] Full social links (contact email is now supplied)
+- [x] Contact links decided: supplied email only; generic social links removed
 - [ ] T-shirt designs (none were present in the supplied folder)
 - [ ] Portrait (optional) and treatment
 - [ ] Domain name and Supabase project confirmation

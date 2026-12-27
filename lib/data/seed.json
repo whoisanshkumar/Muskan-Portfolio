@@ -17,11 +17,7 @@
     },
     "contact": {
       "email": "yadavmuskan844@gmail.com",
-      "socials": [
-        { "label": "Instagram", "href": "https://instagram.com/" },
-        { "label": "GitHub", "href": "https://github.com/" },
-        { "label": "LinkedIn", "href": "https://linkedin.com/" }
-      ]
+      "socials": []
     },
     "closing": {
       "statement": "Curiosity is the only tool I never put down."

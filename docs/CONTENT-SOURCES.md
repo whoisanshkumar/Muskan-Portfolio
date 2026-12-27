@@ -58,11 +58,16 @@ statement. The Skills section now uses her supplied **Creative & Design** and
 labelled **Basic**. HTML, CSS, and JavaScript are separate editable rows.
 Skill descriptions are intentionally `null`; no proficiency claims were invented.
 
+## Hero, closing, and contact
+
+Muskan approved the current hero introduction and closing statement in chat.
+The contact email is **yadavmuskan844@gmail.com**. She chose to show email only,
+so the generic Instagram, GitHub, and LinkedIn links were removed rather than
+published.
+
 ## Still needed before production
 
-- Final hero introduction and closing copy
 - Review/approval of imported titles, descriptions, and alt text
-- Full social URLs (contact email is now supplied)
 - Approved Slay homepage screenshot
 - Any t-shirt designs (none were present in the Drive folder)
 - Optional portrait and treatment

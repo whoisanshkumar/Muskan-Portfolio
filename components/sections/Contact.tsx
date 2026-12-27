@@ -33,20 +33,22 @@ export function Contact({ content }: { content: SiteContent["contact"] }) {
               {content.email}
             </a>
 
-            <ul className="mt-8 flex flex-wrap gap-3" aria-label="Social links">
-              {content.socials.map((s) => (
-                <li key={s.label}>
-                  <a
-                    href={s.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block border border-[var(--border)] px-4 py-2 text-xs uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors hover:border-[var(--off-white)] hover:text-[var(--off-white)]"
-                  >
-                    {s.label} ↗
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {content.socials.length > 0 && (
+              <ul className="mt-8 flex flex-wrap gap-3" aria-label="Social links">
+                {content.socials.map((s) => (
+                  <li key={s.label}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block border border-[var(--border)] px-4 py-2 text-xs uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors hover:border-[var(--off-white)] hover:text-[var(--off-white)]"
+                    >
+                      {s.label} ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
 
           {/* Form */}
