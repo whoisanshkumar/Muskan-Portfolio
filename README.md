@@ -82,7 +82,7 @@ non-asset placeholder copy must be reviewed or replaced before production.
 - [ ] Final hero introduction and closing copy (About is now supplied)
 - [ ] Review imported artwork titles, descriptions, and alt text
 - [ ] Approved Slay homepage screenshot (live URL is confirmed)
-- [ ] Contact email + full social links
+- [ ] Full social links (contact email is now supplied)
 - [ ] T-shirt designs (none were present in the supplied folder)
 - [ ] Portrait (optional) and treatment
 - [ ] Domain name and Supabase project confirmation

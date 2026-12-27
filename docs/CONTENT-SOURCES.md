@@ -62,7 +62,7 @@ Skill descriptions are intentionally `null`; no proficiency claims were invented
 
 - Final hero introduction and closing copy
 - Review/approval of imported titles, descriptions, and alt text
-- Contact email and full social URLs
+- Full social URLs (contact email is now supplied)
 - Approved Slay homepage screenshot
 - Any t-shirt designs (none were present in the Drive folder)
 - Optional portrait and treatment

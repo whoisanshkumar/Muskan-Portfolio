@@ -165,7 +165,7 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 - [ ] Review/approve the imported Drive assets, titles, descriptions, and alt text
 - [ ] Replace the remaining placeholder hero/closing copy (About and skills are supplied)
 - [ ] Supply an approved Slay homepage screenshot (URL and summary are confirmed)
-- [ ] Set contact email + full social links
+- [ ] Set full social links (contact email is now supplied)
 - [ ] Supply any t-shirt designs (none were in the Drive folder)
 - [ ] Connect Supabase, run migrations + seed, verify RLS (anon can't read drafts or messages)
 - [ ] Set Vercel env vars for Preview + Production
