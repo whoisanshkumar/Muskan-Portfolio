@@ -4,7 +4,7 @@
 -- After uploading media to Supabase Storage, replace them with storage object
 -- paths or full public URLs. Draft rows use is_published = false and are hidden
 -- by RLS. Two supplied T-shirt front-view mockups are included; no back views
--- were supplied. New display titles remain provisional pending Muskan's review.
+-- were supplied. Muskan confirmed the current media metadata on 2026-12-27.
 
 -- ── Categories ──
 insert into public.categories (id, slug, name, sort_order) values
@@ -62,15 +62,15 @@ on conflict (id) do nothing;
 -- ── Websites ──
 -- URL, stack, and summary verified from the supplied Slay document/repository.
 -- The homepage screenshot was supplied in Drive as slay_screenshot.png.
--- Project copy still requires Muskan's review before production.
+-- Muskan confirmed the current project copy and screenshot on 2026-12-27.
 insert into public.websites (id, title, role, stack, live_url, summary, hero_image_path, is_published, sort_order) values
   ('d0000000-0000-0000-0000-000000000001', 'Slay — Fashion Landing Page', 'Front-end Development', array['HTML5','CSS3'], 'https://muskan-0410.github.io/Slay/', 'A modern, responsive front-end landing page built using HTML and CSS. This project focuses on clean UI, typography, and layout fundamentals.', '/works/websites/slay-screenshot.png', true, 1)
 on conflict (id) do nothing;
 
 -- ── T-shirts ──
 -- Two supplied front-view mockups. No back views were supplied, so back_image_path
--- remains NULL and the UI does not show a front/back toggle. Display titles are
--- provisional pending Muskan's review; descriptions are intentionally NULL.
+-- remains NULL and the UI does not show a front/back toggle. Muskan confirmed
+-- both titles and the uncropped uploads; descriptions are intentionally NULL.
 insert into public.tshirts (id, title, front_image_path, back_image_path, description, is_published, sort_order) values
   ('e0000000-0000-0000-0000-000000000001', 'पवित्र पापी — T-shirt Design', '/works/tshirts/pavitra-paapi-front.jpg', null, null, true, 1),
   ('e0000000-0000-0000-0000-000000000002', 'Floral Portrait — T-shirt Design', '/works/tshirts/floral-portrait-front.jpg', null, null, true, 2)

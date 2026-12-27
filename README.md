@@ -75,20 +75,20 @@ Real assets have been imported from Muskan's supplied Drive folder:
 
 See `docs/CONTENT-SOURCES.md` for the complete source-to-site file map.
 
-**Some content items are still pending.** Imported artwork metadata must be
-reviewed or replaced before production. The hero introduction and closing copy
-are approved; contact currently shows Muskan's supplied email only.
+**The current launch copy and media are confirmed.** Infrastructure setup and
+final release checks remain. Contact currently shows Muskan's supplied email only.
 
 ## Open items to confirm before publishing
 
 - [x] Hero introduction and closing copy approved
-- [ ] Review imported artwork/motion titles, descriptions, alt text, and mappings
-- [ ] Approve the provisional T-shirt titles and Slay project copy
+- [x] Imported artwork/motion titles, descriptions, alt text, and mappings confirmed
+- [x] T-shirt titles, uncropped uploads, and Slay project copy confirmed
 - [x] Slay homepage screenshot imported from Drive
 - [x] Contact links decided: supplied email only; generic social links removed
 - [x] Two T-shirt front-view mockups supplied; no back views were provided
 - [ ] Portrait (optional) and treatment
 - [ ] Supabase project confirmation; Vercel domain selected for initial launch
+- [ ] Final PR/preview approval and production deployment authorization
 
 The Vercel project `muskan-portfolio` has been created and linked to this
 repository. No production deployment is currently live.

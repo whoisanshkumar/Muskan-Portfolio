@@ -162,8 +162,8 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 
 ## 9. Pre-launch checklist
 
-- [ ] Review/approve the imported Drive assets, titles, descriptions, and alt text
-- [ ] Approve the provisional T-shirt titles and Slay project copy
+- [x] Imported Drive assets, titles, descriptions, alt text, and mappings confirmed
+- [x] T-shirt titles, uncropped uploads, and Slay project copy confirmed
 - [x] Hero introduction and closing copy approved; About and skills are supplied
 - [x] Slay homepage screenshot imported from Drive; full image is preserved
 - [x] Contact links decided: supplied email only; generic social links removed
@@ -171,6 +171,7 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 - [ ] Connect Supabase, run migrations + seed, verify RLS (anon can't read drafts or messages)
 - [ ] Set Vercel env vars for Preview + Production
 - [ ] Deploy a real-content preview and test the contact form end-to-end
+- [ ] Final PR/preview review and explicit production merge/deployment approval
 - [ ] Set `NEXT_PUBLIC_SITE_URL` to the Vercel production URL (custom domain optional later)
 - [ ] Run Lighthouse (target: Performance ≥85, Accessibility ≥95, Best Practices ≥95, SEO ≥95)
 - [ ] Manual test: iOS Safari, Android Chrome, desktop Chrome, desktop Firefox

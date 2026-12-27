@@ -23,7 +23,8 @@ The optimized site assets are committed under `public/works/`.
 | `Instagram Creatives/instapost.jpg` | `public/works/instagram/slay-red-editorial.jpg` | Slay — Red Editorial |
 
 Titles, descriptions, and alt text were drafted from the visible artwork and
-filenames. **Muskan should review and approve them before production.**
+filenames. Muskan confirmed the current metadata and source-to-media mappings
+in chat on 2026-12-27.
 
 ## Imported motion pieces
 
@@ -37,6 +38,8 @@ All motion files are under `public/works/motion/`. Poster frames were extracted
 from the midpoint of each supplied video. Previews are muted H.264 MP4s scaled
 to 720 px wide at 30 fps; the untouched supplied videos are preserved for the
 full player. Display durations in the data are rounded to whole seconds.
+Muskan confirmed the current motion titles, descriptions, and source mappings
+in the same content review.
 
 ## Slay fashion website
 
@@ -49,8 +52,8 @@ full player. Display durations in the data are rounded to whole seconds.
 The URL, stack, and summary are now real. The supplied Drive file
 `slay_screenshot.png` is stored at `public/works/websites/slay-screenshot.png`
 and connected to `heroImagePath`. The screenshot uses `object-contain` so the
-full image is preserved rather than cropped. Project copy still requires
-Muskan's review before production.
+full image is preserved rather than cropped. Muskan confirmed the current
+project copy and screenshot in chat on 2026-12-27.
 
 ## Supplied T-shirt mockups
 
@@ -61,8 +64,8 @@ Muskan's review before production.
 
 Both public files are byte-identical to the uploads and retain their original
 dimensions. No back views were supplied, so no front/back toggle is shown.
-The two display titles are provisional pending Muskan's review; descriptions
-are intentionally `null` rather than invented copy.
+Muskan confirmed both display titles and keeping the uploads uncropped on
+2026-12-27; descriptions are intentionally `null` rather than invented copy.
 
 ## About and skills
 
@@ -82,8 +85,7 @@ published.
 
 ## Still needed before production
 
-- Review/approval of imported artwork/motion titles, descriptions, alt text, and mappings
-- Approval of the provisional T-shirt titles and Slay project copy
 - Optional portrait and treatment
 - Supabase project creation confirmation
 - Set `NEXT_PUBLIC_SITE_URL` to the Vercel production URL (Vercel domain approved for initial launch)
+- Final PR/preview review and explicit production merge/deployment approval
