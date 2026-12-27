@@ -39,12 +39,12 @@
     { "id": "sk-tech-7", "category": "Technical", "name": "SQL", "description": null, "sortOrder": 13, "isPublished": true }
   ],
   "categories": [
-    { "id": "cat-posters", "slug": "posters", "name": "Poster Design", "sortOrder": 1 },
-    { "id": "cat-thumbnails", "slug": "thumbnails", "name": "YouTube Thumbnails", "sortOrder": 2 },
-    { "id": "cat-instagram", "slug": "instagram", "name": "Instagram Creatives", "sortOrder": 3 },
-    { "id": "cat-motion", "slug": "motion", "name": "Motion Design", "sortOrder": 4 },
-    { "id": "cat-web", "slug": "websites", "name": "Website Development", "sortOrder": 5 },
-    { "id": "cat-tshirt", "slug": "tshirts", "name": "T-shirt Designs", "sortOrder": 6 }
+    { "id": "cat-posters", "slug": "posters", "name": "Poster Design", "isPublished": true, "sortOrder": 1 },
+    { "id": "cat-thumbnails", "slug": "thumbnails", "name": "YouTube Thumbnails", "isPublished": true, "sortOrder": 2 },
+    { "id": "cat-instagram", "slug": "instagram", "name": "Instagram Creatives", "isPublished": true, "sortOrder": 3 },
+    { "id": "cat-motion", "slug": "motion", "name": "Motion Design", "isPublished": true, "sortOrder": 4 },
+    { "id": "cat-web", "slug": "websites", "name": "Website Development", "isPublished": true, "sortOrder": 5 },
+    { "id": "cat-tshirt", "slug": "tshirts", "name": "T-shirt Designs", "isPublished": true, "sortOrder": 6 }
   ],
   "artworks": [
     {

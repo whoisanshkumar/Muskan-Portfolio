@@ -54,14 +54,15 @@ export async function getSkills(): Promise<Skill[]> {
 // ── Categories ──
 export async function getCategories(): Promise<Category[]> {
   const supabase = await createClient();
-  if (!supabase) return bySort(local.categories);
+  if (!supabase) return bySort(published(local.categories));
 
   const { data, error } = await supabase
     .from("categories")
     .select("*")
+    .eq("is_published", true)
     .order("sort_order", { ascending: true });
 
-  if (error || !data) return bySort(local.categories);
+  if (error || !data) return bySort(published(local.categories));
   return data.map(rowToCategory);
 }
 
@@ -141,6 +142,7 @@ function rowToCategory(r: any): Category {
     id: r.id,
     slug: r.slug,
     name: r.name,
+    isPublished: r.is_published ?? false,
     sortOrder: r.sort_order,
   };
 }

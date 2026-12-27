@@ -3,10 +3,12 @@
 This document covers how to **update content**, **add artwork/videos**, **deploy**,
 and **roll back**, plus **who holds access** to each account.
 
-> **Status:** The codebase is building. Real Drive media and the Slay website
-> details are imported; final personal copy and several content items remain
-> pending. The Vercel project exists, Supabase is awaiting project creation,
-> and no production deployment is live. See `docs/CONTENT-SOURCES.md`.
+> **Status:** Supplied copy and media are integrated and confirmed. Supabase is
+> configured and migrations through `20261227000002_validate_contact_insert`
+> are applied. The latest Vercel preview builds successfully, but deployment
+> protection currently requires an authenticated preview session for browser
+> checks. No production deployment or production promotion has been approved.
+> See `docs/CONTENT-SOURCES.md`.
 
 ---
 
@@ -16,18 +18,20 @@ and **roll back**, plus **who holds access** to each account.
 | --------- | ----------------------------- | --------------------------------------- |
 | GitHub    | `whoisanshkumar` (owner)      | Repo: `Muskan-Portfolio`. `main` protected (PR required). |
 | Vercel    | `whoisanshkumar's projects` team (owner) | Project `muskan-portfolio` linked to GitHub; no production deployment live. |
-| Supabase  | `whoisanshkumar's Org`        | New `muskan-portfolio` project still needs to be created in the dashboard. |
-| Domain    | _TBD — registrar account_     | Connect in Vercel → Domains.            |
+| Supabase  | `whoisanshkumar's Org`        | Project `muskan-protfolio` (`amedpcdrxkezkfjmomgd`) is active; schema and seed are applied. |
+| Domain    | Vercel project domain          | `muskan-portfolio-sepia.vercel.app` is verified; a custom registrar domain is optional. |
 
-**Action required:** create the Supabase project and confirm the domain registrar
-so ownership is unambiguous.
+**Access note:** keep Supabase service-role and `sb_secret` credentials out of
+browser code and all `NEXT_PUBLIC_*` variables. Production use still requires
+explicit approval after the final preview review.
 
 ---
 
 ## 2. Environment variables
 
-Copy `.env.example` → `.env.local` for local dev. In **Vercel**, set these for
-**Preview** and **Production** separately (Project → Settings → Environment Variables):
+Copy `.env.example` → `.env.local` for local dev. The five variables below are
+currently configured in **Vercel** for Development, Preview, and Production;
+that configuration is not approval to promote or use Production:
 
 | Variable                          | Where it comes from                          |
 | --------------------------------- | -------------------------------------------- |
@@ -39,9 +43,12 @@ Copy `.env.example` → `.env.local` for local dev. In **Vercel**, set these for
 
 - The **anon key is safe to expose** in the browser — Row Level Security governs
   what it can read/write.
-- **Never** put the Supabase **service-role key** in any `NEXT_PUBLIC_*` variable
-  or client code. It bypasses RLS and must stay server-only (this project does not
-  currently need it).
+- **Never** put the Supabase **service-role key** or new `sb_secret` key in any
+  `NEXT_PUBLIC_*` variable or client code. It bypasses RLS and must stay
+  server-only (this project does not currently need either credential).
+- `CONTACT_RATE_LIMIT_SECRET` is stored as a sensitive Vercel variable. The
+  in-memory limiter still needs an authorized deployed-form test; do not treat
+  the variable's presence as proof of end-to-end rate limiting.
 
 ---
 
@@ -60,12 +67,15 @@ Open **Supabase → Table Editor** and edit rows directly:
 | `motion_pieces`  | Motion & Animation       | `is_published = true`     |
 | `websites`       | Website Development      | `is_published = true`     |
 | `tshirts`        | T-shirt Designs          | `is_published = true`     |
-| `categories`     | Poster categories        | (always public)           |
-| `contact_messages` | Contact form inbox     | (insert-only; read in dashboard) |
+| `categories`     | Poster categories        | `is_published = true`     |
+| `contact_messages` | Contact form inbox     | validated insert-only; read in dashboard |
 
-**RLS rule of thumb:** anonymous visitors can only `SELECT` rows where
-`is_published = true`. Drafts stay hidden until you publish them. Anonymous users
-can `INSERT` into `contact_messages` but can never read them back.
+**RLS rule of thumb:** anonymous visitors can only `SELECT` published content
+rows, including categories. Drafts stay hidden until you publish them. Anonymous
+users can `INSERT` into `contact_messages` only when the row passes the RLS
+validation policy; they cannot read, update, or delete messages. Storage media
+buckets are public-read only for browser roles; dashboard/service-role administration
+is used for writes because this site has no authenticated admin client.
 
 ### Site copy (hero, about, contact links, closing)
 
@@ -101,8 +111,9 @@ add rows. T-shirts support separate `front_image_path` and `back_image_path`.
 
 ### Local-only development
 Drop files into `public/works/...` and reference them as `/works/...` in
-`lib/data/seed.json`. Regenerate the placeholder SVGs any time with:
-`node scripts/generate-placeholders.mjs`.
+`lib/data/seed.json` and `supabase/seed.sql`. The legacy
+`scripts/generate-placeholders.mjs` targets removed placeholder assets; do not
+run it for the current supplied media.
 
 ---
 
@@ -119,9 +130,12 @@ npm run build
 ```
 
 1. Open a PR from your feature branch → `main` with the phase's "Done when" checklist.
-2. Review the Vercel preview link.
-3. Confirm Production env vars are set (see §2).
-4. Squash-merge. Vercel deploys `main` to production automatically.
+2. Review the Vercel preview link in an authorized session. The current project
+   uses Vercel SSO protection for non-custom deployment URLs; do not bypass it.
+3. Confirm Production env vars are set (see §2), then obtain explicit production
+   approval after the final preview checks.
+4. Only after that approval, squash-merge. Vercel deploys `main` to production
+   automatically; verify the production canonical URL and smoke-test it.
 
 ---
 
@@ -141,8 +155,16 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 - Validated with **zod** on client and server; includes a **honeypot** field and a
   simple **per-IP rate limit (5/hour)**.
 - Writes to `contact_messages`. Read submissions in **Supabase → Table Editor**.
-- **Note:** the rate limit is in-memory (resets on cold start / per instance). For
-  production scale, move it to a Supabase `rate_limits` table or Vercel KV/Upstash.
+- Migration `20261227000002_validate_contact_insert` replaces the former
+  `WITH CHECK (true)` policy with `validated insert contact_messages`. RLS now
+  enforces trimmed name length 2–80, email length 3–160 plus a basic email shape,
+  message length 10–2000, and an optional user-agent hash of 1–128 characters.
+  There are deliberately no anonymous SELECT, UPDATE, or DELETE policies.
+- **Note:** the rate limit is in-memory (resets on cold start / per instance), and
+  RLS validation is not spam prevention. Keep the honeypot and limiter; for
+  production scale, move the limiter to a Supabase `rate_limits` table or
+  Vercel KV/Upstash. A server-only validated RPC/Edge Function is an optional
+  stronger boundary if direct anonymous table inserts are later disallowed.
 - Without Supabase env vars the form runs in **demo mode** (logs, doesn't persist) so
   the UI flow can be tested locally.
 
@@ -168,10 +190,11 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 - [x] Slay homepage screenshot imported from Drive; full image is preserved
 - [x] Contact links decided: supplied email only; generic social links removed
 - [x] Two T-shirt front-view mockups supplied; no back views were provided
-- [ ] Connect Supabase, run migrations + seed, verify RLS (anon can't read drafts or messages)
-- [ ] Set Vercel env vars for Preview + Production
-- [ ] Deploy a real-content preview and test the contact form end-to-end
+- [x] Connect Supabase, run migrations + seed, verify RLS with rolled-back anon-role tests
+- [x] Set Vercel env vars for Development + Preview + Production (production use still gated)
+- [x] Deploy a real-content preview; build and GitHub checks pass
+- [ ] Complete authorized preview browser/contact/rate-limit testing (SSO protection currently blocks unauthenticated fetches)
 - [ ] Final PR/preview review and explicit production merge/deployment approval
-- [ ] Set `NEXT_PUBLIC_SITE_URL` to the Vercel production URL (custom domain optional later)
-- [ ] Run Lighthouse (target: Performance ≥85, Accessibility ≥95, Best Practices ≥95, SEO ≥95)
+- [x] Set `NEXT_PUBLIC_SITE_URL` to the verified Vercel URL; confirm the production canonical at launch
+- [ ] Run Lighthouse (target: Performance ≥85, Accessibility ≥95, Best Practices ≥95, SEO ≥95; LCP <2.5s)
 - [ ] Manual test: iOS Safari, Android Chrome, desktop Chrome, desktop Firefox

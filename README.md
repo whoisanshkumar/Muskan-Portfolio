@@ -75,8 +75,10 @@ Real assets have been imported from Muskan's supplied Drive folder:
 
 See `docs/CONTENT-SOURCES.md` for the complete source-to-site file map.
 
-**The current launch copy and media are confirmed.** Infrastructure setup and
-final release checks remain. Contact currently shows Muskan's supplied email only.
+**The current launch copy and media are confirmed.** Supabase and Vercel preview
+infrastructure are configured; authorized preview testing and final release checks
+remain. Contact currently shows Muskan's supplied email only. Anonymous contact
+inserts are validated by RLS and remain insert-only.
 
 ## Open items to confirm before publishing
 
@@ -87,11 +89,14 @@ final release checks remain. Contact currently shows Muskan's supplied email onl
 - [x] Contact links decided: supplied email only; generic social links removed
 - [x] Two T-shirt front-view mockups supplied; no back views were provided
 - [ ] Portrait (optional) and treatment
-- [ ] Supabase project confirmation; Vercel domain selected for initial launch
-- [ ] Final PR/preview approval and production deployment authorization
+- [x] Supabase project confirmed; Vercel domain selected for initial launch
+- [x] Supabase schema/seed and Vercel environment variables configured
+- [ ] Authorized final preview review, Lighthouse, and cross-browser checks
+- [ ] Final PR/preview approval and explicit production deployment authorization
 
-The Vercel project `muskan-portfolio` has been created and linked to this
-repository. No production deployment is currently live.
+The Vercel project `muskan-portfolio` is linked to this repository. The latest
+preview builds successfully, but its deployment URL is protected by Vercel SSO.
+No production deployment is currently live.
 
 ## Scripts
 

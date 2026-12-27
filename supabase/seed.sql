@@ -7,13 +7,13 @@
 -- were supplied. Muskan confirmed the current media metadata on 2026-12-27.
 
 -- ── Categories ──
-insert into public.categories (id, slug, name, sort_order) values
-  ('11111111-1111-1111-1111-111111111111', 'posters',    'Poster Design',         1),
-  ('55555555-5555-5555-5555-555555555555', 'thumbnails', 'YouTube Thumbnails',    2),
-  ('66666666-6666-6666-6666-666666666666', 'instagram',  'Instagram Creatives',   3),
-  ('22222222-2222-2222-2222-222222222222', 'motion',     'Motion Design',         4),
-  ('33333333-3333-3333-3333-333333333333', 'websites',   'Website Development',   5),
-  ('44444444-4444-4444-4444-444444444444', 'tshirts',    'T-shirt Designs',       6)
+insert into public.categories (id, slug, name, is_published, sort_order) values
+  ('11111111-1111-1111-1111-111111111111', 'posters',    'Poster Design',         true, 1),
+  ('55555555-5555-5555-5555-555555555555', 'thumbnails', 'YouTube Thumbnails',    true, 2),
+  ('66666666-6666-6666-6666-666666666666', 'instagram',  'Instagram Creatives',   true, 3),
+  ('22222222-2222-2222-2222-222222222222', 'motion',     'Motion Design',         true, 4),
+  ('33333333-3333-3333-3333-333333333333', 'websites',   'Website Development',   true, 5),
+  ('44444444-4444-4444-4444-444444444444', 'tshirts',    'T-shirt Designs',       true, 6)
 on conflict (id) do nothing;
 
 -- ── Skills ──

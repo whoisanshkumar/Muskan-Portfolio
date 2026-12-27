@@ -86,6 +86,10 @@ published.
 ## Still needed before production
 
 - Optional portrait and treatment
-- Supabase project creation confirmation
-- Set `NEXT_PUBLIC_SITE_URL` to the Vercel production URL (Vercel domain approved for initial launch)
+- Authorized preview browser, contact-form, rate-limit, Lighthouse, and cross-browser checks
 - Final PR/preview review and explicit production merge/deployment approval
+- Confirm the production canonical URL at launch
+
+Supabase project creation, schema/seed setup, and the verified Vercel site URL
+are complete. The Vercel domain was approved for initial launch; configuring
+production-target environment variables is not production deployment approval.
