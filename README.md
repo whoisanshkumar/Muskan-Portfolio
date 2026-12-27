@@ -55,26 +55,40 @@ lib/
 supabase/
   migrations/           # Timestamped SQL schema + RLS + storage policies
   seed.sql              # Seed rows matching lib/data/seed.json
-public/works/           # Placeholder artwork (replace with real files)
+public/works/           # Real artwork, thumbnails, social creatives, and motion media
 docs/HANDOFF.md         # Content management + deployment + rollback guide
+docs/CONTENT-SOURCES.md # Drive import map and outstanding content
 ```
 
-## Content & placeholders
+## Content status
 
-**All artwork, project copy, and personal details are currently PLACEHOLDERS.**
-They exist so the UI can be built and reviewed. Replace them with Muskan's real
-assets and approved copy before publishing — see `docs/HANDOFF.md` and the
-"Open items" list below.
+Real assets have been imported from Muskan's supplied Drive folder:
+
+- **9 posters**, **2 YouTube thumbnails**, and **1 Instagram creative**
+- **3 motion pieces** with real poster frames, optimized muted previews, and
+  original full-quality videos
+- The **Slay fashion website** URL, confirmed HTML5/CSS3 stack, and supplied
+  project summary
+- A social-sharing image built from the supplied name, tagline, and artwork
+
+See `docs/CONTENT-SOURCES.md` for the complete source-to-site file map.
+
+**Written personal copy and several content items are still pending.** Existing
+non-asset placeholder copy must be reviewed or replaced before production.
 
 ## Open items to confirm before publishing
 
-- [ ] Final About / hero / project copy
-- [ ] Real artwork, motion, website, and t-shirt files + alt text
-- [ ] Fashion website URL + approved screenshots
-- [ ] Full list of design & animation software names
-- [ ] Contact email + social links
+- [ ] Final About / hero / closing copy
+- [ ] Review imported artwork titles, descriptions, and alt text
+- [ ] Approved Slay homepage screenshot (live URL is confirmed)
+- [ ] Full list of design & animation software names; review skill descriptions
+- [ ] Contact email + full social links
+- [ ] T-shirt designs (none were present in the supplied folder)
 - [ ] Portrait (optional) and treatment
-- [ ] Domain name, GitHub owner, Vercel team, Supabase org
+- [ ] Domain name and Supabase project confirmation
+
+The Vercel project `muskan-portfolio` has been created and linked to this
+repository. No production deployment is currently live.
 
 ## Scripts
 
@@ -83,7 +97,6 @@ npm run dev        # dev server
 npm run build      # production build
 npm run start      # serve production build
 npm run typecheck  # tsc --noEmit
-node scripts/generate-placeholders.mjs  # regenerate placeholder SVGs
 ```
 
 ## License

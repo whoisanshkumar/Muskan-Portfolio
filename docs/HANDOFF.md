@@ -3,9 +3,10 @@
 This document covers how to **update content**, **add artwork/videos**, **deploy**,
 and **roll back**, plus **who holds access** to each account.
 
-> **Status:** The codebase is complete and building. All content is currently
-> placeholder. Connect Supabase + Vercel and replace placeholders before the
-> production launch.
+> **Status:** The codebase is building. Real Drive media and the Slay website
+> details are imported; final personal copy and several content items remain
+> pending. The Vercel project exists, Supabase is awaiting project creation,
+> and no production deployment is live. See `docs/CONTENT-SOURCES.md`.
 
 ---
 
@@ -14,12 +15,12 @@ and **roll back**, plus **who holds access** to each account.
 | Service   | Who holds access              | Notes                                   |
 | --------- | ----------------------------- | --------------------------------------- |
 | GitHub    | `whoisanshkumar` (owner)      | Repo: `Muskan-Portfolio`. `main` protected (PR required). |
-| Vercel    | _TBD — confirm team/account_  | Project linked to the GitHub repo.      |
-| Supabase  | _TBD — confirm organisation_  | Holds Postgres, Storage, and the anon key. |
+| Vercel    | `whoisanshkumar's projects` team (owner) | Project `muskan-portfolio` linked to GitHub; no production deployment live. |
+| Supabase  | `whoisanshkumar's Org`        | New `muskan-portfolio` project still needs to be created in the dashboard. |
 | Domain    | _TBD — registrar account_     | Connect in Vercel → Domains.            |
 
-**Action required:** fill in the Vercel team, Supabase organisation, and domain
-registrar so ownership is unambiguous.
+**Action required:** create the Supabase project and confirm the domain registrar
+so ownership is unambiguous.
 
 ---
 
@@ -161,13 +162,15 @@ For content mistakes, revert the row in Supabase — no redeploy needed.
 
 ## 9. Pre-launch checklist
 
-- [ ] Replace all placeholder artwork/copy with real, approved content
-- [ ] Confirm fashion website URL + screenshots
+- [ ] Review/approve the imported Drive assets, titles, descriptions, and alt text
+- [ ] Replace the remaining placeholder hero/About/closing/skill copy
+- [ ] Supply an approved Slay homepage screenshot (URL and summary are confirmed)
 - [ ] Add real design/motion software names to `skills`
-- [ ] Set contact email + social links
+- [ ] Set contact email + full social links
+- [ ] Supply any t-shirt designs (none were in the Drive folder)
 - [ ] Connect Supabase, run migrations + seed, verify RLS (anon can't read drafts or messages)
 - [ ] Set Vercel env vars for Preview + Production
-- [ ] Test contact form end-to-end on preview and production
+- [ ] Deploy a real-content preview and test the contact form end-to-end
 - [ ] Connect custom domain; update `NEXT_PUBLIC_SITE_URL`
 - [ ] Run Lighthouse (target: Performance ≥85, Accessibility ≥95, Best Practices ≥95, SEO ≥95)
 - [ ] Manual test: iOS Safari, Android Chrome, desktop Chrome, desktop Firefox

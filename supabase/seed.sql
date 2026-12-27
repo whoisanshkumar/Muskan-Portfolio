@@ -1,57 +1,64 @@
 -- Muskan Portfolio — seed data
--- Mirrors lib/data/seed.json so the UI can be developed against either source.
--- Run AFTER the migrations. Idempotent via fixed UUIDs + on conflict do nothing.
--- NOTE: rows marked is_published = false are placeholders pending real content
--- and will NOT be publicly readable (RLS). Flip them true once real files/copy
--- are supplied.
+-- Mirrors lib/data/seed.json. Run AFTER the migrations on a fresh project.
+-- Media paths below reference the committed local files in public/works.
+-- After uploading media to Supabase Storage, replace them with storage object
+-- paths or full public URLs. Draft rows use is_published = false and are hidden
+-- by RLS. No t-shirt rows are included because no designs have been supplied.
 
 -- ── Categories ──
 insert into public.categories (id, slug, name, sort_order) values
-  ('11111111-1111-1111-1111-111111111111', 'posters',  'Posters & Graphic Design', 1),
-  ('22222222-2222-2222-2222-222222222222', 'motion',   'Motion Design',            2),
-  ('33333333-3333-3333-3333-333333333333', 'websites', 'Website Development',      3),
-  ('44444444-4444-4444-4444-444444444444', 'tshirts',  'T-shirt Designs',          4)
+  ('11111111-1111-1111-1111-111111111111', 'posters',    'Poster Design',         1),
+  ('55555555-5555-5555-5555-555555555555', 'thumbnails', 'YouTube Thumbnails',    2),
+  ('66666666-6666-6666-6666-666666666666', 'instagram',  'Instagram Creatives',   3),
+  ('22222222-2222-2222-2222-222222222222', 'motion',     'Motion Design',         4),
+  ('33333333-3333-3333-3333-333333333333', 'websites',   'Website Development',   5),
+  ('44444444-4444-4444-4444-444444444444', 'tshirts',    'T-shirt Designs',       6)
 on conflict (id) do nothing;
 
 -- ── Skills ──
 insert into public.skills (id, category, name, description, sort_order, is_published) values
-  ('a0000000-0000-0000-0000-000000000001', 'Programming & Web', 'Java',           'Application and backend development.',        1, true),
-  ('a0000000-0000-0000-0000-000000000002', 'Programming & Web', 'Python',         'Scripting, automation and data work.',        2, true),
-  ('a0000000-0000-0000-0000-000000000003', 'Programming & Web', 'C',              'Systems-level fundamentals.',                 3, true),
-  ('a0000000-0000-0000-0000-000000000004', 'Programming & Web', 'SQL',            'Relational data modelling and queries.',      4, true),
-  ('a0000000-0000-0000-0000-000000000005', 'Programming & Web', 'HTML',           'Semantic, accessible markup.',                5, true),
-  ('a0000000-0000-0000-0000-000000000006', 'Programming & Web', 'CSS',            'Layout, type and motion systems.',            6, true),
-  ('a0000000-0000-0000-0000-000000000007', 'Programming & Web', 'JavaScript',     'Interactive front-end behaviour.',            7, true),
-  ('a0000000-0000-0000-0000-000000000008', 'Programming & Web', 'React',          'Component-driven interfaces.',                8, true),
-  ('a0000000-0000-0000-0000-000000000009', 'Programming & Web', 'Linux (basics)', 'Shell, filesystems and deployment.',          9, true),
-  -- Placeholders (unpublished until real tool names are supplied):
+  ('a0000000-0000-0000-0000-000000000001', 'Programming & Web', 'Java',           'Application and backend development.',   1, true),
+  ('a0000000-0000-0000-0000-000000000002', 'Programming & Web', 'Python',         'Scripting, automation and data work.',   2, true),
+  ('a0000000-0000-0000-0000-000000000003', 'Programming & Web', 'C',              'Systems-level fundamentals.',            3, true),
+  ('a0000000-0000-0000-0000-000000000004', 'Programming & Web', 'SQL',            'Relational data modelling and queries.', 4, true),
+  ('a0000000-0000-0000-0000-000000000005', 'Programming & Web', 'HTML',           'Semantic, accessible markup.',           5, true),
+  ('a0000000-0000-0000-0000-000000000006', 'Programming & Web', 'CSS',            'Layout, type and motion systems.',       6, true),
+  ('a0000000-0000-0000-0000-000000000007', 'Programming & Web', 'JavaScript',     'Interactive front-end behaviour.',       7, true),
+  ('a0000000-0000-0000-0000-000000000008', 'Programming & Web', 'React',          'Component-driven interfaces.',           8, true),
+  ('a0000000-0000-0000-0000-000000000009', 'Programming & Web', 'Linux (basics)', 'Shell, filesystems and deployment.',     9, true),
   ('a0000000-0000-0000-0000-000000000010', 'Design & Creative Tools', 'Tool — pending', 'PLACEHOLDER: supply design software names.', 10, false),
   ('a0000000-0000-0000-0000-000000000011', 'Motion & Animation',      'Tool — pending', 'PLACEHOLDER: supply motion software names.', 11, false)
 on conflict (id) do nothing;
 
--- ── Artworks (posters) — placeholder SVGs; replace image_path with real uploads ──
+-- ── Static artwork: posters, thumbnails, and Instagram creatives ──
 insert into public.artworks (id, category_id, title, description, image_path, width, height, alt_text, is_published, sort_order) values
-  ('b0000000-0000-0000-0000-000000000001', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 01', 'PLACEHOLDER — replace with real poster.', '/works/posters/01.svg', 1200, 1600, 'Placeholder poster, portrait (replace).', true, 1),
-  ('b0000000-0000-0000-0000-000000000002', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 02', 'PLACEHOLDER — replace with real poster.', '/works/posters/02.svg', 1600, 1200, 'Placeholder poster, landscape (replace).', true, 2),
-  ('b0000000-0000-0000-0000-000000000003', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 03', 'PLACEHOLDER — replace with real poster.', '/works/posters/03.svg', 1200, 1500, 'Placeholder poster, portrait (replace).', true, 3),
-  ('b0000000-0000-0000-0000-000000000004', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 04', 'PLACEHOLDER — replace with real poster.', '/works/posters/04.svg', 1400, 1400, 'Placeholder poster, square (replace).', true, 4),
-  ('b0000000-0000-0000-0000-000000000005', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 05', 'PLACEHOLDER — replace with real poster.', '/works/posters/05.svg', 1200, 1700, 'Placeholder poster, tall (replace).', true, 5),
-  ('b0000000-0000-0000-0000-000000000006', '11111111-1111-1111-1111-111111111111', 'Untitled Poster 06', 'PLACEHOLDER — replace with real poster.', '/works/posters/06.svg', 1600, 1000, 'Placeholder poster, panoramic (replace).', true, 6)
+  ('b0000000-0000-0000-0000-000000000001', '11111111-1111-1111-1111-111111111111', 'Concert Night', 'GLA University Saarthi poster for a Chase Atlantic concert night, dated 1 January 2025 at K.C. Ground.', '/works/posters/concert-night.png', 1587, 2244, 'Concert Night poster with red stage lighting, Chase Atlantic branding, and GLA University event details.', true, 1),
+  ('b0000000-0000-0000-0000-000000000002', '11111111-1111-1111-1111-111111111111', 'Uljhan Se Suljhan Tak — Teal', 'Mental-health and anxiety-management workshop poster using a teal palette and an illustrated counselling scene.', '/works/posters/uljhan-se-suljhan-tak-teal.jpg', 1587, 2244, 'Teal Uljhan Se Suljhan Tak workshop poster with an illustrated counselling scene and GLA University branding.', true, 2),
+  ('b0000000-0000-0000-0000-000000000003', '11111111-1111-1111-1111-111111111111', 'Uljhan Se Suljhan Tak — Pink', 'Pink edition of the Uljhan Se Suljhan Tak mental-health workshop poster, with head silhouettes and line illustrations.', '/works/posters/uljhan-se-suljhan-tak-pink.jpg', 1587, 2245, 'Pink mental-health workshop poster with two head silhouettes, tangled line artwork, and GLA University branding.', true, 3),
+  ('b0000000-0000-0000-0000-000000000004', '11111111-1111-1111-1111-111111111111', 'Gottlich — We Are Open', 'Opening announcement for Gottlich Pizzeria & Cafe, featuring pizza photography, a menu QR code, and contact details.', '/works/posters/gottlich-we-are-open.jpg', 1080, 1920, 'Gottlich Pizzeria and Cafe opening poster with a large pizza, We Are Open typography, and a menu QR code.', true, 4),
+  ('b0000000-0000-0000-0000-000000000005', '11111111-1111-1111-1111-111111111111', '15 August — Independence Day', 'GLA University Students’ Welfare poster celebrating 15 August with a large numeral over the Indian tricolour.', '/works/posters/independence-day.jpg', 1080, 1080, 'Independence Day poster with a large blue 15 August numeral over saffron, white, and green clouds.', true, 5),
+  ('b0000000-0000-0000-0000-000000000006', '11111111-1111-1111-1111-111111111111', 'McDonald’s — Fresh & Trending', 'McDonald’s ‘Fresh & Trending’ promotional creative with food photography and McDelivery packaging.', '/works/posters/mcdonalds-fresh-and-trending.jpg', 1080, 1080, 'McDonald’s promotional poster with a burger, fries, Coca-Cola, chicken pieces, and McDelivery bag.', true, 6),
+  ('b0000000-0000-0000-0000-000000000007', '11111111-1111-1111-1111-111111111111', 'No Smoking', 'Anti-smoking poster combining a burning cigarette, smoke, and graveyard imagery.', '/works/posters/no-smoking.jpg', 1587, 2244, 'No Smoking poster with a burning cigarette, dark smoke, a no-smoking symbol, and graveyard silhouettes.', true, 7),
+  ('b0000000-0000-0000-0000-000000000008', '11111111-1111-1111-1111-111111111111', 'One Teekha Look', 'Illustrated fashion poster reading ‘One Teekha Look and You’re Lit!’', '/works/posters/one-teekha-look.jpg', 1556, 2000, 'Illustrated poster of a woman in traditional Indian clothing with One Teekha Look and You’re Lit banners.', true, 8),
+  ('b0000000-0000-0000-0000-000000000009', '11111111-1111-1111-1111-111111111111', 'Dil Bhi Laal, Vibe Bhi Laal', 'Pink typographic illustration reading ‘Dil Bhi Laal, Vibe Bhi Laal,’ framed by red chillies.', '/works/posters/dil-bhi-laal.jpg', 1414, 2000, 'Pink Dil Bhi Laal Vibe Bhi Laal poster with an illustrated woman’s portrait and red chilli borders.', true, 9),
+  ('b0000000-0000-0000-0000-000000000010', '55555555-5555-5555-5555-555555555555', 'Accept This — YouTube Thumbnail', 'Freelance YouTube thumbnail built around the phrase ‘Accept This’ and a three-person photo composition.', '/works/thumbnails/accept-this.png', 1280, 720, 'YouTube thumbnail with large yellow Accept This typography and three people in a split photo composition.', true, 10),
+  ('b0000000-0000-0000-0000-000000000011', '55555555-5555-5555-5555-555555555555', 'Not Loneliness — YouTube Thumbnail', 'Freelance YouTube thumbnail built around the phrase ‘Not Loneliness’ and a three-person photo composition.', '/works/thumbnails/not-loneliness.png', 1280, 720, 'YouTube thumbnail with large yellow Not Loneliness typography and three people in a split photo composition.', true, 11),
+  ('b0000000-0000-0000-0000-000000000012', '66666666-6666-6666-6666-666666666666', 'Slay — Red Editorial', 'Instagram creative for Slay using red fashion editorial imagery and a social-post layout.', '/works/instagram/slay-red-editorial.jpg', 1080, 1350, 'Instagram post mockup for @slay featuring red fashion editorial photos and social interface elements.', true, 12)
 on conflict (id) do nothing;
 
--- ── Motion pieces — placeholder (no video supplied yet) ──
+-- ── Motion pieces ──
 insert into public.motion_pieces (id, title, description, preview_video_path, poster_path, full_video_path, duration_seconds, is_published, sort_order) values
-  ('c0000000-0000-0000-0000-000000000001', 'Motion Reel 01', 'PLACEHOLDER: no motion files supplied yet.', null, '/works/motion/01-poster.svg', null, null, true, 1)
+  ('c0000000-0000-0000-0000-000000000001', 'New Drops!', 'Slay fashion creative with ‘New Look’ typography, a safety-pin motif, and a shop-now message.', '/works/motion/new-drops-preview.mp4', '/works/motion/new-drops-poster.jpg', '/works/motion/new-drops-full.mp4', 10, true, 1),
+  ('c0000000-0000-0000-0000-000000000002', 'Camstyle', 'Fashion portrait presented inside a digital-camera interface.', '/works/motion/camstyle-preview.mp4', '/works/motion/camstyle-poster.jpg', '/works/motion/camstyle-full.mp4', 9, true, 2),
+  ('c0000000-0000-0000-0000-000000000003', 'New Trends', 'Editorial fashion visual featuring a white outfit and boots in a garden setting.', '/works/motion/new-trends-preview.mp4', '/works/motion/new-trends-poster.jpg', '/works/motion/new-trends-full.mp4', 11, true, 3)
 on conflict (id) do nothing;
 
--- ── Websites — placeholder; confirm real fashion-site URL before publishing ──
+-- ── Websites ──
+-- URL, stack, and summary verified from the supplied Slay document/repository.
+-- hero_image_path remains null until an approved screenshot is supplied.
 insert into public.websites (id, title, role, stack, live_url, summary, hero_image_path, is_published, sort_order) values
-  ('d0000000-0000-0000-0000-000000000001', 'Fashion Boutique Site', 'Design & Build', array['Next.js','TypeScript','CSS'], 'https://example.com', 'PLACEHOLDER: replace with real fashion website URL and approved copy.', '/works/websites/01.svg', true, 1),
-  ('d0000000-0000-0000-0000-000000000002', 'Studio Landing Page', 'Front-end', array['React','Framer Motion'], 'https://example.com', 'PLACEHOLDER: replace with a real case study.', '/works/websites/02.svg', true, 2)
+  ('d0000000-0000-0000-0000-000000000001', 'Slay — Fashion Landing Page', 'Front-end Development', array['HTML5','CSS3'], 'https://muskan-0410.github.io/Slay/', 'A modern, responsive front-end landing page built using HTML and CSS. This project focuses on clean UI, typography, and layout fundamentals.', null, true, 1)
 on conflict (id) do nothing;
 
--- ── T-shirts — placeholder mockups ──
-insert into public.tshirts (id, title, front_image_path, back_image_path, description, is_published, sort_order) values
-  ('e0000000-0000-0000-0000-000000000001', 'Tee — Mark I',  '/works/tshirts/01-front.svg', '/works/tshirts/01-back.svg',  'PLACEHOLDER: replace with real design copy.', true, 1),
-  ('e0000000-0000-0000-0000-000000000002', 'Tee — Mark II', '/works/tshirts/02-front.svg', '/works/tshirts/02-back.svg', 'PLACEHOLDER: replace with real design copy.', true, 2)
-on conflict (id) do nothing;
+-- ── T-shirts ──
+-- No rows: no t-shirt designs were present in the supplied Drive folder.

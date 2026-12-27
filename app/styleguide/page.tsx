@@ -152,19 +152,19 @@ export default function StyleguidePage() {
               {/* Desktop-width frame */}
               <div className="hidden md:block">
                 <MediaFrame
-                  src="/works/posters/01.svg"
-                  alt="Styleguide media frame example, portrait"
-                  width={1200}
-                  height={1600}
+                  src="/works/posters/concert-night.png"
+                  alt="Concert Night poster used as a portrait MediaFrame example"
+                  width={1587}
+                  height={2244}
                 />
               </div>
               {/* Mobile-width frame */}
               <div className="mx-auto w-full max-w-[375px]">
                 <MediaFrame
-                  src="/works/posters/02.svg"
-                  alt="Styleguide media frame example, landscape at mobile width"
-                  width={1600}
-                  height={1200}
+                  src="/works/thumbnails/accept-this.png"
+                  alt="Accept This thumbnail used as a landscape MediaFrame example at mobile width"
+                  width={1280}
+                  height={720}
                 />
               </div>
             </div>

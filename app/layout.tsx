@@ -37,7 +37,7 @@ export const metadata: Metadata = {
       "An interactive digital art exhibition. Work across code, design, poster art, motion and websites.",
     images: [
       {
-        url: "/og-image.svg",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: `${siteName} — portfolio`,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     title: `${siteName} — Part code, part canvas`,
     description:
       "An interactive digital art exhibition. Work across code, design, poster art, motion and websites.",
-    images: ["/og-image.svg"],
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,

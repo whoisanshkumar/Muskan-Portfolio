@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400" role="img" aria-label="POSTER 04">
-  <rect width="100%" height="100%" fill="#252528"/>
-  <defs><pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#D5D3D4" stroke-width="1" opacity="0.06"/></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/>
-  <rect x="840" y="770.0000000000001" width="392.00000000000006" height="392.00000000000006" fill="#64152F"/>
-     <line x1="0" y1="700" x2="1400" y2="700" stroke="#77777D" stroke-width="2" opacity="0.4"/>
-  <text x="112" y="168" font-family="Georgia, serif" font-size="63" fill="#F2EFF0" font-weight="bold" letter-spacing="2">POSTER 04</text>
-  <text x="112" y="238" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#77777D" letter-spacing="3">SQUARE</text>
-  <text x="112" y="1316" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#77777D" letter-spacing="2">PLACEHOLDER — REPLACE WITH REAL ARTWORK</text>
-</svg>

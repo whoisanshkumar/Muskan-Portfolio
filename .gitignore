@@ -38,3 +38,7 @@ Thumbs.db
 
 # Local data overrides (optional, used for local-only content)
 /data/local
+
+# Raw connector downloads / media-processing staging.
+# Optimized site assets live in public/works and are committed deliberately.
+/google_drive/
